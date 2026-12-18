@@ -1,5 +1,3 @@
-# Maintainer: AlphaLynx <alphalynx at alphalynx dot dev>
-
 pkgname=antigravity
 pkgver=2.42.0
 pkgrel=1
